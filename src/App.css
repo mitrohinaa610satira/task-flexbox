@@ -4,3 +4,44 @@ body,
     height: 100%;
     margin: 0;
 }
+
+.container {
+    width: 700px;
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.container .item {
+    width: 100px;
+    height: 100px;
+    background-color: #DAA520;
+    border-radius: 50%;
+}
+
+/* 1-й элемент — сверху */
+.container .item:nth-child(1) {
+    align-self: flex-start;
+}
+
+/* 2-й элемент — по центру */
+.container .item:nth-child(2) {
+    align-self: center;
+}
+
+/* 3-й элемент — снизу */
+.container .item:nth-child(3) {
+    align-self: flex-end;
+}
+
+/* 4-й элемент — по центру */
+.container .item:nth-child(4) {
+    align-self: center;
+}
+
+/* 5-й элемент — сверху */
+.container .item:nth-child(5) {
+    align-self: flex-start;
+}
+/* готово */
